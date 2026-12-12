@@ -1,0 +1,102 @@
+[
+ {
+  "system": "redis",
+  "n": 1000,
+  "workload": "memory",
+  "rep": 0,
+  "used_memory": 2454184,
+  "used_memory_rss": 11489280
+ },
+ {
+  "system": "redis",
+  "n": 10000,
+  "workload": "memory",
+  "rep": 0,
+  "used_memory": 16315184,
+  "used_memory_rss": 25313280
+ },
+ {
+  "system": "redis",
+  "n": 100000,
+  "workload": "memory",
+  "rep": 0,
+  "used_memory": 154067760,
+  "used_memory_rss": 165302272
+ },
+ {
+  "system": "redis",
+  "n": 1000000,
+  "workload": "memory",
+  "rep": 0,
+  "used_memory": 1533530432,
+  "used_memory_rss": 1568477184
+ },
+ {
+  "system": "memcached",
+  "n": 1000,
+  "workload": "memory",
+  "rep": 0,
+  "bytes": 1238916,
+  "total_malloced": 2097152,
+  "curr_items": 1000
+ },
+ {
+  "system": "memcached",
+  "n": 10000,
+  "workload": "memory",
+  "rep": 0,
+  "bytes": 12389715,
+  "total_malloced": 16777216,
+  "curr_items": 10000
+ },
+ {
+  "system": "memcached",
+  "n": 100000,
+  "workload": "memory",
+  "rep": 0,
+  "bytes": 123898998,
+  "total_malloced": 152043520,
+  "curr_items": 100000
+ },
+ {
+  "system": "memcached",
+  "n": 1000000,
+  "workload": "memory",
+  "rep": 0,
+  "bytes": 1238972761,
+  "total_malloced": 1498415104,
+  "curr_items": 1000000
+ },
+ {
+  "system": "postgres",
+  "n": 1000,
+  "workload": "memory",
+  "rep": 0,
+  "table_bytes": 1228800,
+  "total_bytes": 1286144
+ },
+ {
+  "system": "postgres",
+  "n": 10000,
+  "workload": "memory",
+  "rep": 0,
+  "table_bytes": 11755520,
+  "total_bytes": 12345344
+ },
+ {
+  "system": "postgres",
+  "n": 100000,
+  "workload": "memory",
+  "rep": 0,
+  "table_bytes": 117104640,
+  "total_bytes": 121946112
+ },
+ {
+  "system": "postgres",
+  "n": 1000000,
+  "workload": "memory",
+  "rep": 0,
+  "table_bytes": 1170718720,
+  "total_bytes": 1224900608
+ }
+]

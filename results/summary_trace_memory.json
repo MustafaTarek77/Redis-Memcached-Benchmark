@@ -1,0 +1,94 @@
+[
+ {
+  "system": "redis",
+  "n": 1000,
+  "used_memory": 1288624,
+  "used_memory_rss": 10223616
+ },
+ {
+  "system": "redis",
+  "n": 10000,
+  "used_memory": 2623512,
+  "used_memory_rss": 11419648
+ },
+ {
+  "system": "redis",
+  "n": 100000,
+  "used_memory": 12287496,
+  "used_memory_rss": 21319680
+ },
+ {
+  "system": "redis",
+  "n": 1000000,
+  "used_memory": 73979960,
+  "used_memory_rss": 83861504
+ },
+ {
+  "system": "memcached",
+  "n": 1000,
+  "bytes": 214639,
+  "total_malloced": 15728640,
+  "curr_items": 685
+ },
+ {
+  "system": "memcached",
+  "n": 10000,
+  "bytes": 1500257,
+  "total_malloced": 19922944,
+  "curr_items": 5053
+ },
+ {
+  "system": "memcached",
+  "n": 100000,
+  "bytes": 10931698,
+  "total_malloced": 27262976,
+  "curr_items": 37222
+ },
+ {
+  "system": "memcached",
+  "n": 1000000,
+  "bytes": 71611757,
+  "total_malloced": 92274688,
+  "curr_items": 243876
+ },
+ {
+  "system": "pg",
+  "n": 1000,
+  "total_bytes": 417792
+ },
+ {
+  "system": "pg",
+  "n": 10000,
+  "total_bytes": 2064384
+ },
+ {
+  "system": "pg",
+  "n": 100000,
+  "total_bytes": 12877824
+ },
+ {
+  "system": "pg",
+  "n": 1000000,
+  "total_bytes": 84025344
+ },
+ {
+  "system": "pg_unlogged",
+  "n": 1000,
+  "total_bytes": 434176
+ },
+ {
+  "system": "pg_unlogged",
+  "n": 10000,
+  "total_bytes": 2080768
+ },
+ {
+  "system": "pg_unlogged",
+  "n": 100000,
+  "total_bytes": 12894208
+ },
+ {
+  "system": "pg_unlogged",
+  "n": 1000000,
+  "total_bytes": 83722240
+ }
+]
